@@ -26,11 +26,15 @@
 <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white">
 <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white">
 <img src="https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white">
+<img src="https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white">
+<img src="https://img.shields.io/badge/PyMuPDF-1D3F72?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/pikepdf-555555?style=flat-square&logo=python&logoColor=white">
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
 <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white">
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white">
 <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white">
 <img src="https://img.shields.io/badge/PyInstaller-2B5B84?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white">
 <img src="https://img.shields.io/badge/.NET_Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white">
 <img src="https://img.shields.io/badge/WinForms-68217A?style=flat-square&logo=dotnet&logoColor=white">
 <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white">
@@ -52,10 +56,10 @@ const narae = {
   based: "Gyeonggi, Korea 🇰🇷",
   materials: ["Amorphous ribbon", "Nanocrystalline core", "Gas-atomized powder"],
   code: ["Python", "C#", "JavaScript", "TypeScript", "Rust"],
-  stack: ["Claude Code", "PyQt6", "PySide6", "WinForms", "pywebview", "Electron", "React Three Fiber", "NumPy·SciPy·Matplotlib", "Marlin·G-code", "Telegram Bot", "GitHub Releases"],
+  stack: ["Claude Code", "PyQt6", "PySide6", "PyMuPDF·pikepdf", "WinForms", "pywebview", "Electron", "React Three Fiber", "NumPy·SciPy·Matplotlib", "Marlin·G-code", "Telegram Bot", "GitHub Releases"],
   building: {
     labTools: ["LCR_Logger", "elemcalc", "xrd-amorph-checker", "PSA_Viewer", "DataLab", "RSP_Logger"],
-    utilities: ["secure_browser", "Key_Macro"],
+    utilities: ["secure_browser", "Key_Macro", "PDF_Toolkit"],
     forChurch: ["bitgil"],
     forFun: ["Cremaker_Control"],
   },
@@ -75,6 +79,7 @@ const narae = {
 | [**RSP_Logger**](https://github.com/Dubitnarae/RSP_Logger) | ![](https://img.shields.io/github/v/release/Dubitnarae/RSP_Logger?style=flat-square&label=&color=0969da&cacheSeconds=3600) | 리본 멜트스피너 공정값 기록기. LS XGB PLC에서 읽기 전용으로 값을 받아 출탕 시작을 자동 감지해 CSV로 기록 |
 | [**secure_browser**](https://github.com/Dubitnarae/secure_browser) | ![](https://img.shields.io/github/v/release/Dubitnarae/secure_browser?style=flat-square&label=&color=0969da&cacheSeconds=3600) | Secure Browser. 화면 캡처를 막고 보안 로그를 남기는 Windows용 웹 브라우저 |
 | [**Key_Macro**](https://github.com/Dubitnarae/Key_Macro) | ![](https://img.shields.io/github/v/release/Dubitnarae/Key_Macro?style=flat-square&label=&color=0969da&cacheSeconds=3600) | 키보드·마우스 매크로. 단축키로 기록·실행, 마우스 위치·화면 색 가져오기 |
+| [**PDF_Toolkit**](https://github.com/Dubitnarae/PDF_Toolkit) | ![](https://img.shields.io/github/v/release/Dubitnarae/PDF_Toolkit?style=flat-square&label=&color=0969da&cacheSeconds=3600) | 회사 문서를 외부 사이트에 올리지 않고 PC 안에서 처리하는 PDF 도구. 암호 해제·병합·분할·압축·워터마크·가리기, Office·한글 → PDF, 탐색기 우클릭 메뉴 |
 | [**bitgil**](https://github.com/Dubitnarae/bitgil) | ![](https://img.shields.io/github/v/release/Dubitnarae/bitgil?style=flat-square&label=&color=0969da&cacheSeconds=3600) | 빛길. 교회 3D 조명 DMX 제어 프로그램. 콘솔 없이 PC와 USB-DMX로 조명 36대를 3D 화면에서 조정하고, 씬 저장·페이드 재생, 폰으로 원격 조작 |
 | [**Cremaker_Control**](https://github.com/Dubitnarae/Cremaker_Control) | ![](https://img.shields.io/github/v/release/Dubitnarae/Cremaker_Control?style=flat-square&label=&color=0969da&cacheSeconds=3600) | Cremaker Metal V2 3D 프린터 컨트롤러. USB로 실시간 조작하고 프린터 화면 조작까지 감지해 로그로 수집, 3D 진행 보기·출력 기록·텔레그램 알림 |
 
