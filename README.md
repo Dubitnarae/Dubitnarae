@@ -44,6 +44,7 @@
 <img src="https://img.shields.io/badge/Metal_3D_Printing-555555?style=flat-square&logo=printables&logoColor=white">
 <img src="https://img.shields.io/badge/Telegram_Bot-26A5E4?style=flat-square&logo=telegram&logoColor=white">
 <img src="https://img.shields.io/badge/GitHub_Releases-181717?style=flat-square&logo=github&logoColor=white">
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
 <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white">
 
 </div>
