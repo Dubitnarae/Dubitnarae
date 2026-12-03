@@ -45,6 +45,20 @@
 <img src="https://img.shields.io/badge/Telegram_Bot-26A5E4?style=flat-square&logo=telegram&logoColor=white">
 <img src="https://img.shields.io/badge/GitHub_Releases-181717?style=flat-square&logo=github&logoColor=white">
 <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white">
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white">
+<img src="https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white">
+<img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white">
+<img src="https://img.shields.io/badge/Workbox-FF6F00?style=flat-square&logo=googlechrome&logoColor=white">
+<img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white">
+<img src="https://img.shields.io/badge/YAML-CB171E?style=flat-square&logo=yaml&logoColor=white">
+<img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white">
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white">
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white">
+<img src="https://img.shields.io/badge/Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=black">
+<img src="https://img.shields.io/badge/Oxlint-32F3E9?style=flat-square&logo=oxc&logoColor=black">
+<img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white">
+<img src="https://img.shields.io/badge/Behringer_X32_OSC-333333?style=flat-square">
 <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white">
 
 </div>
@@ -57,11 +71,11 @@ const narae = {
   based: "Gyeonggi, Korea 🇰🇷",
   materials: ["Amorphous ribbon", "Nanocrystalline core", "Gas-atomized powder"],
   code: ["Python", "C#", "JavaScript", "TypeScript", "Rust"],
-  stack: ["Claude Code", "PyQt6", "PySide6", "PyMuPDF·pikepdf", "WinForms", "pywebview", "Electron", "React Three Fiber", "NumPy·SciPy·Matplotlib", "Marlin·G-code", "Telegram Bot", "GitHub Releases"],
+  stack: ["Claude Code", "PyQt6", "PySide6", "PyMuPDF·pikepdf", "WinForms", "pywebview", "Electron", "React Three Fiber", "Vite·Tailwind CSS", "PWA", "NumPy·SciPy·Matplotlib", "Marlin·G-code", "Telegram Bot", "GitHub Releases"],
   building: {
     labTools: ["LCR_Logger", "elemcalc", "xrd-amorph-checker", "PSA_Viewer", "DataLab", "RSP_Logger"],
-    utilities: ["secure_browser", "Key_Macro", "PDF_Toolkit"],
-    forChurch: ["bitgil"],
+    utilities: ["secure_browser", "Key_Macro", "PDF_Toolkit", "Du_Launcher"],
+    forChurch: ["bitgil", "sorigil"],
     forFun: ["Cremaker_Control"],
   },
   funFact: "측정 장비 옆에서 코드를 짭니다 🔬",
@@ -81,7 +95,9 @@ const narae = {
 | [**secure_browser**](https://github.com/Dubitnarae/secure_browser) | ![](https://img.shields.io/github/v/release/Dubitnarae/secure_browser?style=flat-square&label=&color=0969da&cacheSeconds=3600) | Secure Browser. 화면 캡처를 막고 보안 로그를 남기는 Windows용 웹 브라우저 |
 | [**Key_Macro**](https://github.com/Dubitnarae/Key_Macro) | ![](https://img.shields.io/github/v/release/Dubitnarae/Key_Macro?style=flat-square&label=&color=0969da&cacheSeconds=3600) | 키보드·마우스 매크로. 단축키로 기록·실행, 마우스 위치·화면 색 가져오기 |
 | [**PDF_Toolkit**](https://github.com/Dubitnarae/PDF_Toolkit) | ![](https://img.shields.io/github/v/release/Dubitnarae/PDF_Toolkit?style=flat-square&label=&color=0969da&cacheSeconds=3600) | 회사 문서를 외부 사이트에 올리지 않고 PC 안에서 처리하는 PDF 도구. 암호 해제·병합·분할·압축·워터마크·가리기, Office·한글 → PDF, 탐색기 우클릭 메뉴 |
+| [**Du_Launcher**](https://github.com/Dubitnarae/Du_Launcher) | ![](https://img.shields.io/github/v/release/Dubitnarae/Du_Launcher?style=flat-square&label=&color=0969da&cacheSeconds=3600) | Du 런처. 위 Windows 프로그램들을 한 창에서 실행·설치·업데이트. 새 PC에서는 버튼 한 번으로 전부 설치 |
 | [**bitgil**](https://github.com/Dubitnarae/bitgil) | ![](https://img.shields.io/github/v/release/Dubitnarae/bitgil?style=flat-square&label=&color=0969da&cacheSeconds=3600) | 빛길. 교회 3D 조명 DMX 제어 프로그램. 콘솔 없이 PC와 USB-DMX로 조명 36대를 3D 화면에서 조정하고, 씬 저장·페이드 재생, 폰으로 원격 조작 |
+| [**sorigil**](https://github.com/Dubitnarae/sorigil) | [![](https://img.shields.io/badge/web_app-open-0969da?style=flat-square)](https://dubitnarae.github.io/sorigil/) | 소리길. 교회 방송실 음향 도우미(Behringer X32 Compact). 예배 준비 체크리스트·증상별 문제 해결·장비 안내를 폰에서 보고, 인터넷 없이도 열리는 PWA |
 | [**Cremaker_Control**](https://github.com/Dubitnarae/Cremaker_Control) | ![](https://img.shields.io/github/v/release/Dubitnarae/Cremaker_Control?style=flat-square&label=&color=0969da&cacheSeconds=3600) | Cremaker Metal V2 3D 프린터 컨트롤러. USB로 실시간 조작하고 프린터 화면 조작까지 감지해 로그로 수집, 3D 진행 보기·출력 기록·텔레그램 알림 |
 
 ### When someone reviews my code...
