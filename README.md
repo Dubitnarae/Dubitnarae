@@ -74,7 +74,7 @@ const narae = {
   stack: ["Claude Code", "PyQt6", "PySide6", "PyMuPDF·pikepdf", "WinForms", "pywebview", "Electron", "React Three Fiber", "Vite·Tailwind CSS", "PWA", "NumPy·SciPy·Matplotlib", "Marlin·G-code", "Telegram Bot", "GitHub Releases"],
   building: {
     labTools: ["LCR_Logger", "elemcalc", "xrd-amorph-checker", "PSA_Viewer", "DataLab", "RSP_Logger"],
-    utilities: ["secure_browser", "Key_Macro", "PDF_Toolkit", "Du_Launcher"],
+    utilities: ["secure_browser", "Key_Macro", "Du_Toolkit", "Du_Launcher"],
     forChurch: ["bitgil", "sorigil"],
     forFun: ["Cremaker_Control"],
   },
@@ -94,7 +94,7 @@ const narae = {
 | [**RSP_Logger**](https://github.com/Dubitnarae/RSP_Logger) | ![](https://img.shields.io/github/v/release/Dubitnarae/RSP_Logger?style=flat-square&label=&color=0969da&cacheSeconds=3600) | 리본 멜트스피너 공정값 기록기. LS XGB PLC에서 읽기 전용으로 값을 받아 출탕 시작을 자동 감지해 CSV로 기록 |
 | [**secure_browser**](https://github.com/Dubitnarae/secure_browser) | ![](https://img.shields.io/github/v/release/Dubitnarae/secure_browser?style=flat-square&label=&color=0969da&cacheSeconds=3600) | Secure Browser. 화면 캡처를 막고 보안 로그를 남기는 Windows용 웹 브라우저 |
 | [**Key_Macro**](https://github.com/Dubitnarae/Key_Macro) | ![](https://img.shields.io/github/v/release/Dubitnarae/Key_Macro?style=flat-square&label=&color=0969da&cacheSeconds=3600) | 키보드·마우스 매크로. 단축키로 기록·실행, 마우스 위치·화면 색 가져오기 |
-| [**PDF_Toolkit**](https://github.com/Dubitnarae/PDF_Toolkit) | ![](https://img.shields.io/github/v/release/Dubitnarae/PDF_Toolkit?style=flat-square&label=&color=0969da&cacheSeconds=3600) | 회사 문서를 외부 사이트에 올리지 않고 PC 안에서 처리하는 PDF 도구. 암호 해제·병합·분할·압축·워터마크·가리기, Office·한글 → PDF, 탐색기 우클릭 메뉴 |
+| [**Du_Toolkit**](https://github.com/Dubitnarae/Du_Toolkit) | ![](https://img.shields.io/github/v/release/Dubitnarae/Du_Toolkit?style=flat-square&label=&color=0969da&cacheSeconds=3600) | 회사 문서를 외부 사이트에 올리지 않고 PC 안에서 처리하는 PDF·이미지 도구(옛 이름 PDF_Toolkit). 암호 해제·병합·분할·압축·워터마크·가리기, Office·한글 → PDF, 탐색기 우클릭 메뉴 |
 | [**Du_Launcher**](https://github.com/Dubitnarae/Du_Launcher) | ![](https://img.shields.io/github/v/release/Dubitnarae/Du_Launcher?style=flat-square&label=&color=0969da&cacheSeconds=3600) | Du 런처. 위 Windows 프로그램들을 한 창에서 실행·설치·업데이트. 새 PC에서는 버튼 한 번으로 전부 설치 |
 | [**bitgil**](https://github.com/Dubitnarae/bitgil) | ![](https://img.shields.io/github/v/release/Dubitnarae/bitgil?style=flat-square&label=&color=0969da&cacheSeconds=3600) | 빛길. 교회 3D 조명 DMX 제어 프로그램. 콘솔 없이 PC와 USB-DMX로 조명 36대를 3D 화면에서 조정하고, 씬 저장·페이드 재생, 폰으로 원격 조작 |
 | [**sorigil**](https://github.com/Dubitnarae/sorigil) | [![](https://img.shields.io/badge/web_app-open-0969da?style=flat-square)](https://dubitnarae.github.io/sorigil/) | 소리길. 교회 방송실 음향 도우미(Behringer X32 Compact). 예배 준비 체크리스트·증상별 문제 해결·장비 안내를 폰에서 보고, 인터넷 없이도 열리는 PWA |
