@@ -32,6 +32,17 @@
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
 <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white">
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
+<img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white">
+<img src="https://img.shields.io/badge/Real--ESRGAN-7B3FE4?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/Tesseract_OCR-3C8DBC?style=flat-square&logo=google&logoColor=white">
+<img src="https://img.shields.io/badge/RapidOCR-FF6F61?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/Pillow-3776AB?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
+<img src="https://img.shields.io/badge/openpyxl-217346?style=flat-square&logo=microsoftexcel&logoColor=white">
+<img src="https://img.shields.io/badge/pywin32-0078D4?style=flat-square&logo=windows&logoColor=white">
+<img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white">
+<img src="https://img.shields.io/badge/Pretendard-000000?style=flat-square&logo=googlefonts&logoColor=white">
 <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white">
 <img src="https://img.shields.io/badge/PyInstaller-2B5B84?style=flat-square&logo=python&logoColor=white">
 <img src="https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white">
@@ -71,7 +82,7 @@ const narae = {
   based: "Gyeonggi, Korea 🇰🇷",
   materials: ["Amorphous ribbon", "Nanocrystalline core", "Gas-atomized powder"],
   code: ["Python", "C#", "JavaScript", "TypeScript", "Rust"],
-  stack: ["Claude Code", "PyQt6", "PySide6", "PyMuPDF·pikepdf", "WinForms", "pywebview", "Electron", "React Three Fiber", "Vite·Tailwind CSS", "PWA", "NumPy·SciPy·Matplotlib", "Marlin·G-code", "Telegram Bot", "GitHub Releases"],
+  stack: ["Claude Code", "PyQt6", "PySide6", "PyMuPDF·pikepdf", "WinForms", "pywebview", "Electron", "React Three Fiber", "Vite·Tailwind CSS", "PWA", "NumPy·SciPy·Matplotlib", "OpenCV", "ONNX Runtime", "Tesseract·RapidOCR", "SQLite", "Marlin·G-code", "Telegram Bot", "GitHub Releases"],
   building: {
     labTools: ["LCR_Logger", "elemcalc", "xrd-amorph-checker", "PSA_Viewer", "DataLab", "RSP_Logger"],
     utilities: ["secure_browser", "Key_Macro", "Du_Toolkit", "Du_Launcher"],
@@ -89,15 +100,15 @@ const narae = {
 | [**LCR_Logger**](https://github.com/Dubitnarae/LCR_Logger) | ![](https://img.shields.io/github/v/release/Dubitnarae/LCR_Logger?style=flat-square&label=&color=0969da&cacheSeconds=3600) | HIOKI IM3536 LCR 미터 측정값을 USB로 받아 CSV로 자동 기록. |
 | [**elemcalc**](https://github.com/Dubitnarae/elemcalc) | ![](https://img.shields.io/github/v/release/Dubitnarae/elemcalc?style=flat-square&label=&color=0969da&cacheSeconds=3600) | 원소 함량 계산기. at% ⇄ wt% 변환, 원료별 칭량·최저 원가 조합, 실제 조성 역계산 |
 | [**xrd_amorph_checker**](https://github.com/Dubitnarae/xrd-amorph-checker) | ![](https://img.shields.io/github/v/release/Dubitnarae/xrd-amorph-checker?style=flat-square&label=&color=0969da&cacheSeconds=3600) | XRD 비정질 판정 도우미. .xrdml·CSV 결과에서 halo를 피팅하고 결정 피크를 찾아 비정질·결정상·나노결정상 후보를 판정 |
-| [**PSA_Viewer**](https://github.com/Dubitnarae/PSA_Viewer) | ![](https://img.shields.io/github/v/release/Dubitnarae/PSA_Viewer?style=flat-square&label=&color=0969da&cacheSeconds=3600) | PSA 입도 뷰어. HORIBA LA-960(.ngb)·Malvern Mastersizer 2000(.mea) 결과를 열어 D10·D50·D90·Span, 수율 계산, 분말 혼합 시 입도분포 예측 |
-| [**DataLab**](https://github.com/Dubitnarae/DataLab) | ![](https://img.shields.io/github/v/release/Dubitnarae/DataLab?style=flat-square&label=&color=0969da&cacheSeconds=3600) | R&D 데이터 해석·그래프. VSM(M-H 루프) Hc·Mr·Ms·각형비 계산, XRD 판정 결과 표시, 논문·PPT용 그래프 저장, 측정 이력 DB |
+| [**PSA_Viewer**](https://github.com/Dubitnarae/PSA_Viewer) | ![](https://img.shields.io/github/v/release/Dubitnarae/PSA_Viewer?style=flat-square&label=&color=0969da&cacheSeconds=3600) | 빛알 PSA(옛 이름 PSA 입도 뷰어). HORIBA LA-960(.ngb)·Malvern Mastersizer 2000(.mea) 결과를 열어 D10·D50·D90·Span, 수율 계산, 분말 혼합 시 입도분포 예측, 사용자 입경(.siz)과 장비 양식 보고서 인쇄 |
+| [**DataLab**](https://github.com/Dubitnarae/DataLab) | ![](https://img.shields.io/github/v/release/Dubitnarae/DataLab?style=flat-square&label=&color=0969da&cacheSeconds=3600) | R&D 데이터 해석·그래프. VSM(M-H 루프) Hc·Mr·Ms·각형비, XRD 판정·Scherrer 결정 크기, STA(DSC·TG) Tx·ΔTx·결정화 엔탈피·Kissinger 활성화 에너지, XPS(.VGD·.vgp 피팅·원자 %·깊이 분포), AES·인장·ICP·TEM(dm3 FFT 비정질 판정), PSA·LCR 겹쳐 그리기, 논문·PPT용 그래프 저장, 측정 이력 DB, 밤사이 자동 처리 |
 | [**RSP_Logger**](https://github.com/Dubitnarae/RSP_Logger) | ![](https://img.shields.io/github/v/release/Dubitnarae/RSP_Logger?style=flat-square&label=&color=0969da&cacheSeconds=3600) | 리본 멜트스피너 공정값 기록기. LS XGB PLC에서 읽기 전용으로 값을 받아 출탕 시작을 자동 감지해 CSV로 기록 |
 | [**secure_browser**](https://github.com/Dubitnarae/secure_browser) | ![](https://img.shields.io/github/v/release/Dubitnarae/secure_browser?style=flat-square&label=&color=0969da&cacheSeconds=3600) | Secure Browser. 화면 캡처를 막고 보안 로그를 남기는 Windows용 웹 브라우저 |
 | [**Key_Macro**](https://github.com/Dubitnarae/Key_Macro) | ![](https://img.shields.io/github/v/release/Dubitnarae/Key_Macro?style=flat-square&label=&color=0969da&cacheSeconds=3600) | 키보드·마우스 매크로. 단축키로 기록·실행, 마우스 위치·화면 색 가져오기 |
-| [**Du_Toolkit**](https://github.com/Dubitnarae/Du_Toolkit) | ![](https://img.shields.io/github/v/release/Dubitnarae/Du_Toolkit?style=flat-square&label=&color=0969da&cacheSeconds=3600) | 회사 문서를 외부 사이트에 올리지 않고 PC 안에서 처리하는 PDF·이미지 도구(옛 이름 PDF_Toolkit). 암호 해제·병합·분할·압축·워터마크·가리기, Office·한글 → PDF, 탐색기 우클릭 메뉴 |
+| [**Du_Toolkit**](https://github.com/Dubitnarae/Du_Toolkit) | ![](https://img.shields.io/github/v/release/Dubitnarae/Du_Toolkit?style=flat-square&label=&color=0969da&cacheSeconds=3600) | 회사 문서를 외부 사이트에 올리지 않고 PC 안에서 처리하는 PDF·이미지 도구(옛 이름 PDF_Toolkit). 암호 해제·병합·분할·압축·워터마크·가리기, Office·한글·TXT·EPUB → PDF, 스캔 PDF OCR(한국어·영어), 이미지 압축·크기·형식 변환·워터마크, AI 얼굴 흐림·배경 제거·해상도 올리기, 탐색기 우클릭 메뉴 |
 | [**Du_Launcher**](https://github.com/Dubitnarae/Du_Launcher) | ![](https://img.shields.io/github/v/release/Dubitnarae/Du_Launcher?style=flat-square&label=&color=0969da&cacheSeconds=3600) | Du 런처. 위 Windows 프로그램들을 한 창에서 실행·설치·업데이트. 새 PC에서는 버튼 한 번으로 전부 설치 |
-| [**bitgil**](https://github.com/Dubitnarae/bitgil) | ![](https://img.shields.io/github/v/release/Dubitnarae/bitgil?style=flat-square&label=&color=0969da&cacheSeconds=3600) | 빛길. 교회 3D 조명 DMX 제어 프로그램. 콘솔 없이 PC와 USB-DMX로 조명 36대를 3D 화면에서 조정하고, 씬 저장·페이드 재생, 폰으로 원격 조작 |
-| [**sorigil**](https://github.com/Dubitnarae/sorigil) | [![](https://img.shields.io/badge/web_app-open-0969da?style=flat-square)](https://dubitnarae.github.io/sorigil/) | 소리길. 교회 방송실 음향 도우미(Behringer X32 Compact). 예배 준비 체크리스트·증상별 문제 해결·장비 안내를 폰에서 보고, 인터넷 없이도 열리는 PWA |
+| [**bitgil**](https://github.com/Dubitnarae/bitgil) | ![](https://img.shields.io/github/v/release/Dubitnarae/bitgil?style=flat-square&label=&color=0969da&cacheSeconds=3600) | 빛길. 교회 3D 조명 DMX 제어 프로그램. 콘솔 없이 PC와 USB-DMX로 조명 36대를 3D 화면에서 조정하고, 씬 저장·페이드 재생, 폰·터치스크린으로 원격 조작 |
+| [**sorigil**](https://github.com/Dubitnarae/sorigil) | [![](https://img.shields.io/badge/web_app-open-0969da?style=flat-square)](https://dubitnarae.github.io/sorigil/) | 소리길. 교회 방송실 음향 도우미(Behringer X32 Compact). 예배 준비 체크리스트·증상별 문제 해결·장비 안내를 폰에서 보고, 인터넷 없이도 열리는 PWA. 방송실 PC 중계로 X32 상태 실시간 보기(읽기 전용)·사운드체크 게인 도우미 |
 | [**Cremaker_Control**](https://github.com/Dubitnarae/Cremaker_Control) | ![](https://img.shields.io/github/v/release/Dubitnarae/Cremaker_Control?style=flat-square&label=&color=0969da&cacheSeconds=3600) | Cremaker Metal V2 3D 프린터 컨트롤러. USB로 실시간 조작하고 프린터 화면 조작까지 감지해 로그로 수집, 3D 진행 보기·출력 기록·텔레그램 알림 |
 
 ### When someone reviews my code...
